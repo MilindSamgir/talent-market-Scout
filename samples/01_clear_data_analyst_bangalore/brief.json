@@ -1,0 +1,69 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "A short summary.",
+  "insights": [
+    {
+      "text": "50 relevant postings analysed; about 600 listings match the search terms on the source board; 100% were posted in the last 30 days (median age 8 days).",
+      "confidence": "High",
+      "n_postings": 50,
+      "fact_id": "f_demand"
+    },
+    {
+      "text": "A grounded finding.",
+      "confidence": "Medium",
+      "n_postings": 22,
+      "fact_id": "f_employers"
+    },
+    {
+      "text": "A grounded finding.",
+      "confidence": "Medium",
+      "n_postings": 21,
+      "fact_id": "f_comp"
+    },
+    {
+      "text": "A grounded finding.",
+      "confidence": "High",
+      "n_postings": 50,
+      "fact_id": "f_skill_0"
+    },
+    {
+      "text": "A grounded finding.",
+      "confidence": "Medium",
+      "n_postings": 25,
+      "fact_id": "f_skill_1"
+    },
+    {
+      "text": "A grounded finding.",
+      "confidence": "Medium",
+      "n_postings": 25,
+      "fact_id": "f_skill_2"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": {
+      "min": 91500.0,
+      "max": 103500.0,
+      "currency": "INR",
+      "period": "annual"
+    },
+    "lead_skills": [
+      "SQL",
+      "Python",
+      "PostgreSQL"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Because of signals."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_analysed": 50,
+    "postings_fetched": 50,
+    "search_retries": 0,
+    "assumptions": [],
+    "warnings": []
+  }
+}
