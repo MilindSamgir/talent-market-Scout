@@ -38,5 +38,3 @@ if __name__ == "__main__":
     print(build_graph().get_graph().draw_mermaid())
 
 
-git remote add origin https://github.com/MilindSamgir/talent-market-scout.git
-git push -u origin main
